@@ -1,0 +1,3 @@
+# Your content from part 1 or from the ancient source,
+# now merged with the part 2 files.
+# Ensure that you have included the corresponding file content without any changes.
